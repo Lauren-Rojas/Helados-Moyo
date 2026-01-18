@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Solicitud de Helado - Moyo</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="interaccion/javascript.js" defer></script>
+</head>
+<body>
+
+  <h2>🍦 Solicitud de Autoservicio - Helados Moyo 🍨</h2>
+  
+  <form id="formularioHelado">
+    <label>Nombre completo:
+      <input id="nombre" type="text" name="nombre" required>
+    </label>
+
+    <label>Cédula:
+      <input id="cedula" type="text" name="cedula" required>
+    </label>
+
+    <label>Sabor de helado:
+      <select id="sabor" name="sabor" required>
+        <option value="">Seleccione un sabor</option>
+        <option value="taro">Taro</option>
+        <option value="matcha">Matcha</option>
+        <option value="chocolate">Chocolate</option>
+        <option value="fresa">Fresa</option>
+        <option value="mango">Mango</option>
+      </select>
+    </label>
+
+    <label>Tamaño:
+      <select id="tamano" name="tamano" required>
+        <option value="">Seleccione el tamaño</option>
+        <option value="pequeno">Pequeño</option>
+        <option value="mediano">Mediano</option>
+        <option value="grande">Grande</option>
+      </select>
+    </label>
+
+    <label>Toppings:</label>
+    <div class="checkbox-group">
+      <label><input type="checkbox" name="toppings" value="gomitas"> Gomitas de oso</label>
+      <label><input type="checkbox" name="toppings" value="bolitas"> Bolitas de chocolate</label>
+      <label><input type="checkbox" name="toppings" value="pearls"> Pearls</label>
+      <label><input type="checkbox" name="toppings" value="tapioca"> Tapioca</label>
+      <label><input type="checkbox" name="toppings" value="fresa"> Pedazos de fresa</label>
+      <label><input type="checkbox" name="toppings" value="mango"> Pedazos de mango</label>
+      <label><input type="checkbox" name="toppings" value="pasas"> Pasas</label>
+      <label><input type="checkbox" name="toppings" value="almendras"> Almendras</label>
+      <label><input type="checkbox" name="toppings" value="frambuesas"> Frambuesas</label>
+      <label><input type="checkbox" name="toppings" value="chocoAmargo"> Chocolate amargo</label>
+    </div>
+
+    <label>Cantidad:
+      <input id="cantidad" type="number" name="cantidad" min="1" value="1" required>
+    </label>
+
+    <button onclick="enviar()" type="button">Enviar Solicitud</button>
+  </form>
+
+  <div id="resultado"></div>
+</body>
+</html>
